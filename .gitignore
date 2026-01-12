@@ -168,3 +168,23 @@ gradle-app.setting
 *.hprof
 
 # End of https://www.toptal.com/developers/gitignore/api/intellij,gradle,java
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+
+# Docker volumes
+localstack_data/
+
+# Logs
+logs/
+*.log
+
+# Logs
+logs/
+*.log
+

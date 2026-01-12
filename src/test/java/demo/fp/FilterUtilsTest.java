@@ -1,17 +1,12 @@
 // 'src/test/java/demo/fp/FilterUtilsTest.java'
 package demo.fp;
 
-import org.junit.jupiter.api.BeforeAll;
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.params.ParameterizedTest;
-import org.junit.jupiter.params.provider.Arguments;
-import org.junit.jupiter.params.provider.MethodSource;
 
 import java.util.List;
-import java.util.stream.Stream;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 
 class FilterUtilsTest {
 
@@ -22,19 +17,6 @@ class FilterUtilsTest {
             new Person("Dan", 15, List.of("student")),
             new Person("Eve", 28, List.of("dev", "gamer"))
     );
-
-    //FUNCTIONAL PROGRAMMING TESTS
-    private ProcessPerson processor;
-
-    @BeforeAll
-    static void beforeAll() {
-
-    }
-
-    @BeforeEach
-    void setUp() {
-        processor = new ProcessPerson(true);
-    }
 
     @Test
     void filtersAdults() {
